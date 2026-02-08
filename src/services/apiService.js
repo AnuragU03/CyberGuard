@@ -432,7 +432,7 @@ class APIService {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'API-Key': '0197251c-d670-774a-ba58-f984605398a6'
+          'API-Key': ''
         },
         body: JSON.stringify({
           url: url,
